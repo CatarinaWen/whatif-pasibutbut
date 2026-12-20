@@ -27,6 +27,7 @@ ol.m li,ol.rec li{margin:.45em 0}
 pre{white-space:pre-wrap;background:rgba(127,127,127,.12);padding:14px;border-radius:10px;font-size:15px;font-family:inherit}
 .small{font-size:14px;color:var(--muted)}
 a{color:var(--c)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(127,127,127,.12);padding:0 4px;border-radius:4px;word-break:break-word}
 mark.todo{background:#fff0a8;color:#5a4500;padding:0 3px;border-radius:3px}
 .printonly{display:none}
 @media print{

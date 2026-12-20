@@ -10,22 +10,28 @@
 <main>
   <p class="noprint"><a href="index.html">← 回到作品</a></p>
   <h1>製作紀錄：每一步的提示詞與 AI 回覆</h1>
-  <p class="lead">用到的 AI：Claude（史料、因果鏈、分鏡、提示詞）、Gemini Nano Banana 3（圖片與海報插圖）、<mark class="todo">【影片模型】</mark>（影片）、Microsoft Edge 文字轉語音（旁白）、Claude Code（剪接、上字幕、海報排版、架站）。</p>
+  <p class="lead">用到的 AI：Claude（史料、因果鏈、分鏡、提示詞）、Gemini Nano Banana 3（圖片與海報插圖）、Google Flow（Omni 1.2 Flash）（影片）、Microsoft Edge 文字轉語音（旁白）、Claude Code（剪接、上字幕、海報排版、架站）。</p>
 
   <h2>步驟 1：史料與因果鏈</h2>
   <p>Claude 提議題目並列出事實與來源。我改選原住民文化題目，自己找到高美館明立國文章，留 5 條，刪掉 Taiwan.md 那篇沒經人審的資料。接著 Claude 代寫因果鏈並挑出兩處跳躍；兩處都接受，改了第 1 步與第 2→3 步。</p>
 
   <h2>步驟 2：故事與分鏡</h2>
-  <p>Claude 先問 3 題，再產出一句話故事、8 格分鏡、旁白與海報文字。我選主角 A（虛構青年）與「誰有權記錄誰」。<mark class="todo">【你改了什麼】</mark></p>
-  <p>最後只用 6 張：原本第 2 張（唱片裝箱下山）和第 7 張（老年 Biung 與孫女）沒有放進作品。<mark class="todo">【為什麼刪掉這兩張】</mark></p>
+  <p>Claude 先問 3 題，再產出一句話故事、8 格分鏡、旁白與海報文字。我選主角 A（虛構青年）與「誰有權記錄誰」。</p>
+  <p>我刪掉了原本 8 格分鏡中的第 2 張（唱片裝箱下山）與第 7 張（老年 Biung 與孫女），精簡為 6 張。原因是第 2 張屬於過渡性質，拿掉後故事節奏更緊湊，能直接從 1943 錄音切入 1945 空襲；第 7 張則與第 6 張（現代孫女與長輩在社區教室）功能重複，保留孫女獨自整理數位檔案、背後坐著長輩的畫面，更能傳達「部落自己記錄」的現代延續感。</p>
 
   <h2>步驟 3：圖片故事</h2>
   <p>工具：Gemini Nano Banana 3。每張都在描述最後貼上同一段角色描述（Biung 的臉型、髮型、藤編肩袋），並要求畫面不能有文字。</p>
-  <p><mark class="todo">【AI 給的結果一句；哪張重生、為什麼、怎麼改提示詞】</mark></p>
-  <ul><li><a href="record/prompts.txt">角色描述與每張圖、每段影片的提示詞</a></li></ul>
+  <p>整體風格與角色一致度高，但有 2 張圖經檢查後重新生成／修改：</p>
+  <ol>
+    <li><b>第 4 張（1950 年代小米田唱歌）：</b>初版 AI 在唱歌的圓圈裡畫進了女性，不符合布農族傳統 pasibutbut 的男性合唱習俗。我保留原本提示詞，在最後加上 <code>only men in the singing circle</code> 後重生成。</li>
+    <li><b>第 3 張（1945 空襲燒毀唱片）：</b>初版雖然木箱燒焦，但周圍的房屋太完整、缺乏空襲大火的真實感。我上傳原圖並指示「這張的房子也需要被燒得很嚴重」，讓 AI 把障子門與榻榻米加上嚴重焦黑與火光。</li>
+    <li><b>第 6 張（現代孫女）：</b>提示詞特別註明主角是孫女，避免 AI 把 Biung（男性）的設定套到女性臉上，只保留同款的「手編藤編肩袋」作為世代傳承的符號。</li>
+  </ol>
+  <ul><li><a href="record/prompts.txt">角色描述與每張圖、每段影片的提示詞草稿</a>（實際送出時有再依畫面調整）</li></ul>
 
   <h2>步驟 4：AI 生成短片</h2>
-  <p>工具：<mark class="todo">【影片模型】</mark> 圖生影片。5 段各用一張圖當第一個畫面，提示詞都寫了畫面裡的人或物要怎麼動。<mark class="todo">【AI 給的結果一句；有沒有重生、留下了什麼】</mark></p>
+  <p>工具：Google Flow（Omni 1.2 Flash） 圖生影片。5 段各用一張圖當第一個畫面，提示詞都寫了畫面裡的人或物要怎麼動（例如 <code>Subtle slow camera push in. The men gently sway in a circle while singing…</code>、<code>Flames flicker and glow intensely outside the broken window…</code>）。</p>
+  <p>為了節省每月 50 點的免費額度，在 Google Flow 的代理設定中選擇 Omni 1.2 Flash、16:9 比例、每次生成 1 個項目，並開啟「生成前需確認：一律」。5 段影片皆一次成功保留（未浪費點數重生），保留了 AI 生成的微動態（火光搖曳、煙霧飄散、族人微微晃動與環境音），並交由 Claude Code 調整速度與停格以配合旁白長度。</p>
   <p>剪接（Claude Code）：5 段片段各 4–6 秒，加起來太短，所以配合旁白長度放慢 1.06–1.6 倍，clip4、clip5 末尾停格；旁白用 Microsoft Edge 文字轉語音（zh-TW HsiaoChen），字幕與旁白同文、每行不超過 16 字；影片模型的環境音調到約 30%；最後接 2 秒結尾字卡「虛構歷史｜誰有權記錄誰？」，總長約 33 秒。</p>
   <ul>
     <li><a href="record/narration.txt">旁白稿</a></li>

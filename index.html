@@ -40,7 +40,7 @@
   </div>
 
   <h2>② AI 生成短片（約 33 秒）</h2>
-  <p>5 段都用 <mark class="todo">【影片模型】</mark> 的圖生影片產生：每段上傳圖片故事的一張當第一個畫面，再貼上動作提示詞。旁白用 Microsoft Edge 文字轉語音，字幕、左上角「虛構歷史・影像由 AI 生成」與結尾字卡在剪接時加上，影片模型產生的環境音調低保留。</p>
+  <p>5 段都用 Google Flow（Omni 1.2 Flash） 的圖生影片產生：每段上傳圖片故事的一張當第一個畫面，再貼上動作提示詞。旁白用 Microsoft Edge 文字轉語音，字幕、左上角「虛構歷史・影像由 AI 生成」與結尾字卡在剪接時加上，影片模型產生的環境音調低保留。</p>
   <video controls playsinline preload="metadata" poster="img1.jpg" src="video.mp4"></video>
   <p class="small noprint"><a href="video.mp4">影片直接連結（可下載）</a></p>
   <div class="frames">
@@ -62,8 +62,8 @@
   <h2>④ 方法自述</h2>
   <ol class="m">
     <li><b>打破的假設：</b>「被外國學者錄下來才算被保存」。這是 Boden 的探索型：只改唱片的命運，其餘照史實，在原本就可能發生的另一格裡推演。</li>
-    <li><b>用了哪些 AI：</b>Claude 用在列史料、挑因果跳躍、寫分鏡與提示詞；Gemini Nano Banana 3 用在生圖與海報插圖；<mark class="todo">【影片模型】</mark>用在 5 段圖生影片；Microsoft Edge 文字轉語音念旁白；Claude Code 用在剪接、上字幕、排海報文字與架站。</li>
-    <li><b>AI 停在哪裡：</b><mark class="todo">【寫成動作，例如：我自己剪接、上字幕；我自己畫海報時間線；我刪掉畫錯的現代黑膠並重生；我決定分歧後不讓黑澤出現】</mark></li>
+    <li><b>用了哪些 AI：</b>Claude 用在列史料、挑因果跳躍、寫分鏡與提示詞；Gemini Nano Banana 3 用在生圖與海報插圖；Google Flow（Omni 1.2 Flash） 用在 5 段圖生影片；Microsoft Edge 文字轉語音念旁白；Claude Code 用在剪接、上字幕、排海報文字與架站。</li>
+    <li><b>AI 停在哪裡：</b>我決定不採用原本分鏡中的全部 8 格（刪掉第 2 張與第 7 張，保留最核心的 6 張）；我自己發現 1950 年代小米田圍圈唱歌的畫面混入了女性，不符合傳統 pasibutbut（祈禱小米豐收歌）的習俗，因此要求重生成「只有男性」的版本；我也要求把 1945 年東京空襲那張的房子改得「燒得更嚴重」，並確認每張圖片的人物（Biung）與藤編肩袋設定保持一致。</li>
     <li><b>我的判斷：</b>選原住民題目、選「誰有權記錄誰」這把尺、讓虛構青年 Biung 當主角，以及在第 5 張讓他擋在錄音機前。</li>
   </ol>
 
@@ -77,9 +77,9 @@
     <li>動作 1｜Claude｜提議題目並列出事實與來源｜我改選原住民文化題目，自己找到高美館明立國文章，留 5 條，刪掉 Taiwan.md 那篇沒經人審的資料。</li>
     <li>動作 2｜Claude｜代寫因果鏈並挑出兩處跳躍｜兩處都接受，改了第 1 步與第 2→3 步。</li>
     <li>動作 3｜Claude｜寫兩張圖的提示詞｜由我自己生圖、檢查年代錯誤。</li>
-    <li>動作 4｜Claude｜先問 3 題，再產出一句話故事、8 格分鏡、旁白與海報文字｜我選主角 A（虛構青年）與「誰有權記錄誰」；<mark class="todo">【你改了什麼】</mark></li>
-    <li>動作 5｜Gemini Nano Banana 3｜<mark class="todo">【提示詞】</mark>｜<mark class="todo">【AI 給的結果一句】</mark>｜<mark class="todo">【你怎麼處理】</mark></li>
-    <li>動作 6｜<mark class="todo">【影片模型】</mark>｜<mark class="todo">【提示詞】</mark>｜<mark class="todo">【AI 給的結果一句】</mark>｜<mark class="todo">【你怎麼處理】</mark></li>
+    <li>動作 4｜Claude｜先問 3 題，再產出一句話故事、8 格分鏡、旁白與海報文字｜我選主角 A（虛構青年）與「誰有權記錄誰」；刪掉了原本 8 格分鏡中的第 2 張（唱片裝箱下山）與第 7 張（老年 Biung 與孫女），精簡成 6 張，讓故事焦點集中在「燒毀」與「部落傳唱／自己記錄」的對比上。</li>
+    <li>動作 5｜Gemini Nano Banana 3｜1943／1950s／1970s／Present day… 每張最後貼上角色描述：<code>Biung, a Bunun Indigenous man from Taiwan, lean face, short black hair, dark skin, always carries a hand-woven rattan shoulder bag. No text, no letters, no writing anywhere in the image. 16:9.</code>（以及最後加上的 <code>only men in the singing circle</code>、海報插圖的 <code>3:4 ratio, Aged archival paper texture…</code>）｜成功生成 6 張風格連貫、角色統一的 16:9 故事圖與 1 張 3:4 檔案紙質感海報插圖。｜我檢查出 1950 年代小米田的初版圖片中出現了女性，於是加上 <code>only men in the singing circle</code> 重生成；空襲燒毀圖的房子不夠焦黑，我要求重新編輯讓房屋毀損更嚴重；現代那張則移除男性主角描述、改為孫女背著同款藤編肩袋。</li>
+    <li>動作 6｜Google Flow（Omni 1.2 Flash）｜上傳 5 張故事圖作為首幀，分別貼上微動態英文提示詞（例如：<code>Subtle slow camera push in. The men gently sway in a circle while singing…</code>、<code>Flames flicker and glow intensely outside the broken window…</code>）｜在 50 點免費額度限制下，以 Omni 1.2 Flash、16:9、單次生成 1 個項目的設定，產出 5 段各 4～6 秒的圖生影片。｜確認沒有出現嚴重變形後全部保留；因為點數有限，只在「代理設定」中將「生成前需確認」設為「一律」，並把環境音留到後續剪輯時調低至約 30%。</li>
     <li>動作 7｜Claude Code｜整理圖片、剪接影片、上字幕、架站上線｜把 5 段片段統一成 1280×720、30fps，配合旁白長度放慢 1.06–1.6 倍（clip4、clip5 末尾停格）；用 Microsoft Edge 文字轉語音（zh-TW HsiaoChen）念旁白，原音調到約 30%；燒上繁體字幕、左上角「虛構歷史・影像由 AI 生成」與 2 秒結尾字卡；把 Gemini 生的海報插圖排上原本的主張、時間線與三行說明；建 GitHub Pages 網站並逐一檢查每個檔案都能公開打開。</li>
   </ol>
   <p class="small"><b>反思（不計分）：</b>沒有 AI 的話，我會卡在影片。我不會畫畫也不會做動畫，最多只能做靜態圖輪播。</p>
