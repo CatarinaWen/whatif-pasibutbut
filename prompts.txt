@@ -1,0 +1,40 @@
+生圖與生影片提示詞（請在網頁工具裡使用）
+====================================
+
+【A. 生圖】用 Gemini 或 ChatGPT 生圖。每張都要把「角色描述」貼在最後。
+圖三 img3、圖四 img4 已經有了，不用重生。
+
+角色描述（每張都貼）：
+Biung, a Bunun Indigenous man from Taiwan, lean face, short black hair, dark skin, always carries a hand-woven rattan shoulder bag. No text, no letters, no writing anywhere in the image. 16:9.
+
+img1｜1943 black and white documentary photo, Taiwan mountain village, Bunun men standing in a circle singing with arms around each other's shoulders, a 1940s portable disc recording machine with thick shellac 78rpm discs on a wooden table, a Japanese man in 1940s clothes seen only from behind, young Biung (age 20) standing beside the machine. [角色描述]
+
+img2｜1943 black and white photo, steep mountain path in Taiwan, two porters carrying a wooden crate down the slope, young Biung (age 20) watching from above, wind, mist. [角色描述]
+
+img5｜1950s black and white photo, millet field in Taiwan mountains, Bunun villagers singing in a circle, Biung (age 30) among them, peaceful afternoon. [角色描述]
+
+img6｜1970s faded color photo, mountain village, an outsider researcher holding a reel-to-reel tape recorder, middle-aged Biung (age 50) standing in front of the singers with one hand raised, serious expression. [角色描述]
+
+img7｜1990s color photo, old Biung (age 70) sitting with village elders, his granddaughter holding a cassette tape recorder toward them, warm light. [角色描述]
+
+img8｜present day natural color photo, a young Bunun woman carrying the same hand-woven rattan shoulder bag, sitting at a laptop in a village community room, elders sitting in the background, the laptop screen shows no readable text. [角色描述]
+
+生完每張檢查：同一個人認得出來嗎（看藤編肩袋）？有沒有亂碼字？有沒有多出來的人或現代物品？唱片是不是厚的蟲膠，而不是亮面黑膠？
+
+
+【B. 生影片】用「圖生影片 image-to-video」。
+可以用 可靈 Kling（klingai.com）、海螺 Hailuo（hailuoai.video）或 Gemini 的 Veo。通常有免費額度，實際以網站為準。
+上傳圖片、貼上動作提示詞，長度選 5–6 秒，比例 16:9。下載後依序命名 clip1.mp4 到 clip5.mp4。
+注意：只有鏡頭推近或平移不算數，畫面裡一定要有東西在動，所以每段提示詞都寫了人或物的動作。
+
+clip1（用 img1）｜The men in the circle sway slowly side to side as they sing, their chests rising with breath, the disc on the recording machine slowly turns, the young man with the woven bag glances at the machine. Slow push-in. Black and white film grain.
+
+clip2（用 img4）｜Embers glow and pulse on the charred wooden crate, thin smoke rises and drifts, small sparks float upward, the fire outside the window flickers. Static camera. Black and white with orange fire.
+
+clip3（用 img5）｜Wind moves through the millet, villagers sway together as they sing, a child runs into the circle. Gentle handheld camera. Black and white.
+
+clip4（用 img6）｜The middle-aged man steps forward and raises his hand, the researcher stops and slowly lowers the tape recorder, the singers behind them look on. Faded 1970s color.
+
+clip5（用 img8）｜The young woman turns from the laptop toward the elders and smiles, an elder begins to sing, she lifts her phone to record them. Slow push-in. Natural color.
+
+生完檢查：人物有沒有變形、臉有沒有換人、畫面裡有沒有亂碼字。不行就重生一次。
