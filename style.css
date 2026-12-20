@@ -1,0 +1,48 @@
+:root{--c:#8a2a22;--ink:#22201c;--paper:#f6f1e7;--muted:#6b6357;--line:#d8cfbf}
+@media (prefers-color-scheme:dark){:root{--c:#e08a7f;--ink:#ece6da;--paper:#1d1b18;--muted:#a9a196;--line:#3a352e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.75}
+main{max-width:920px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.25;margin:.3em 0 .2em}
+h2{font-size:25px;margin:2.2em 0 .6em;color:var(--c);border-bottom:2px solid var(--line);padding-bottom:4px}
+h3{font-size:19px;margin:1.6em 0 .4em}
+.ai{display:inline-block;background:#e8a33d;color:#22201c;font-weight:700;padding:2px 10px;border-radius:6px;font-size:15px}
+.meta{color:var(--muted);margin:0}
+.lead{font-size:19px}
+.box{background:rgba(127,127,127,.09);padding:14px 18px;border-radius:10px}
+.links{font-size:16px}
+.links a{word-break:break-all}
+.story{display:grid;gap:28px}
+figure{margin:0}
+figure img{width:100%;border-radius:10px;display:block;background:#ccc}
+figcaption{font-size:17px;margin-top:6px}
+figcaption b{color:var(--c);margin-right:.4em}
+.tag{display:inline-block;font-size:13px;padding:0 8px;border-radius:4px;margin-right:6px;vertical-align:2px}
+.fact{background:#dfe7df;color:#22301f}.fic{background:#b3261e;color:#fff}
+video{width:100%;border-radius:10px;display:block;background:#000}
+.frames{display:none}
+.poster{max-width:560px}
+.poster img{width:100%;border-radius:10px;display:block}
+ol.m li,ol.rec li{margin:.45em 0}
+pre{white-space:pre-wrap;background:rgba(127,127,127,.12);padding:14px;border-radius:10px;font-size:15px;font-family:inherit}
+.small{font-size:14px;color:var(--muted)}
+a{color:var(--c)}
+mark.todo{background:#fff0a8;color:#5a4500;padding:0 3px;border-radius:3px}
+.printonly{display:none}
+@media print{
+  :root{--paper:#fff;--ink:#111;--c:#8a2a22;--muted:#555;--line:#ccc}
+  body{font-size:13px;line-height:1.6}
+  main{max-width:none;padding:0}
+  h1{font-size:28px}h2{font-size:19px;margin-top:1.4em;break-after:avoid}
+  .lead{font-size:14px}
+  .printonly{display:block}
+  .noprint,video{display:none!important}
+  .frames{display:block}
+  .story{grid-template-columns:1fr 1fr;gap:14px}
+  figcaption{font-size:12.5px}
+  figure,li,pre,.box{break-inside:avoid}
+  .poster-page{break-before:page;break-after:page}
+  .poster{max-width:none;text-align:center}
+  .poster img{width:auto;max-width:100%;max-height:228mm;margin:0 auto}
+  a{color:var(--c);text-decoration:underline}
+}
